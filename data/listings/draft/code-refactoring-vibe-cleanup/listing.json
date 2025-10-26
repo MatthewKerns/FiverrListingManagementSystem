@@ -1,0 +1,131 @@
+{
+  "id": "listing-vibe-code-cleanup-p0",
+  "created_at": "2025-10-25T00:00:00.000Z",
+  "updated_at": "2025-10-25T00:00:00.000Z",
+  "status": "draft",
+  "version": 1,
+  "category": "code-refactoring",
+  "tags": [
+    "vibe-code-cleanup",
+    "premium",
+    "enterprise",
+    "clean-architecture",
+    "p0"
+  ],
+  "keywords": [
+    "code refactoring",
+    "clean architecture",
+    "technical debt",
+    "legacy code",
+    "SOLID principles"
+  ],
+  "title": "I will transform your legacy code using enterprise-grade refactoring patterns",
+  "description": "Transform your technical debt into a competitive advantage using battle-tested enterprise refactoring patterns and Clean Architecture.\n\n## WHAT YOU GET\n\n🏗️ **Clean Architecture Implementation**\n- Not just \"clean code\" - full architectural transformation\n- SOLID principles + Domain-driven design patterns\n- Public methodology: @matthewkerns/software-development-best-practices-guide\n\n📊 **Measurable Results**\n- Before/after complexity metrics (cyclomatic complexity, coupling)\n- 3x faster feature development (measured and documented)\n- Technical debt reduction (quantified in report)\n\n📚 **Enterprise Documentation**\n- Inline code comments explaining WHY (not just WHAT)\n- Architecture Decision Records (ADRs)\n- Developer onboarding guide for your team\n\n🔍 **Detailed Analysis Report**\n- Before/after comparison with metrics\n- Refactoring decisions explained\n- Future improvement roadmap\n\n## WHY CHOOSE ME\n\n✅ 6+ years enterprise experience with legacy code modernization\n✅ Public best-practices repository (audit my methodology anytime)\n✅ Specialized in Clean Architecture (not just clean code)\n✅ 100% satisfaction guarantee\n✅ Before/after metrics prove ROI\n\n## LANGUAGES & TECHNOLOGIES\n\nJavaScript/TypeScript, Python, React, Node.js, Next.js, Angular, Vue.js - Any modern stack.\n\n## IMPORTANT: Contact Before Ordering!\n\nShare:\n- Codebase size (lines of code or number of files)\n- Current biggest pain points\n- Desired outcome after refactoring\n\nReady to 3x your development velocity? Let's transform that legacy nightmare into a maintainable masterpiece your developers will actually enjoy working on.\n\n**Reference:** https://github.com/matthewkerns/software-development-best-practices-guide",
+  "search_tags": [
+    "code refactoring",
+    "clean architecture",
+    "technical debt",
+    "legacy code",
+    "SOLID principles"
+  ],
+  "faqs": [
+    {
+      "question": "What is Clean Architecture and how is it different from just 'clean code'?",
+      "answer": "Clean Architecture is an enterprise-grade architectural pattern that organizes code into distinct layers (domain, application, infrastructure) with clear dependencies. While 'clean code' focuses on readability and naming, Clean Architecture ensures your codebase is maintainable, testable, and adaptable to change. Our refactoring includes full architectural transformation, not just cosmetic improvements."
+    },
+    {
+      "question": "How do you measure the '3x faster development' claim?",
+      "answer": "We provide before/after metrics including: cyclomatic complexity (code complexity), coupling metrics (dependencies), and velocity measurements (features per sprint). In our experience, reducing technical debt through Clean Architecture patterns typically results in 2-4x faster feature development. We document these metrics in your deliverable report."
+    },
+    {
+      "question": "Can I see your methodology before ordering?",
+      "answer": "Yes! Our complete methodology is public: @matthewkerns/software-development-best-practices-guide on GitHub/npm. You can audit our approach to naming conventions, function design, error handling, refactoring patterns, and architectural principles before making a purchase decision."
+    }
+  ],
+  "requirements": [
+    "Codebase size (lines of code or number of files)",
+    "Current biggest pain points (slow development, frequent bugs, hard to modify?)",
+    "Technology stack (React, Node.js, Python, etc.)",
+    "Desired outcome (what changes after refactoring?)",
+    "Timeline constraints (if any)"
+  ],
+  "packages": {
+    "basic": {
+      "name": "Basic",
+      "description": "Essential Code Cleanup",
+      "price": 145,
+      "delivery_days": 2,
+      "revisions": 1,
+      "features": [
+        "Up to 3 files or 500 lines refactored",
+        "SOLID principles implementation",
+        "Inline code documentation",
+        "Before/after complexity metrics",
+        "Refactoring summary report"
+      ]
+    },
+    "standard": {
+      "name": "Standard",
+      "description": "Professional Refactoring",
+      "price": 345,
+      "delivery_days": 3,
+      "revisions": 2,
+      "features": [
+        "Up to 10 files or 2000 lines refactored",
+        "Clean Architecture patterns",
+        "SOLID + DRY principles",
+        "Comprehensive documentation",
+        "Before/after metrics report",
+        "Architecture decision records (ADRs)",
+        "Developer onboarding guide"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "description": "Enterprise Transformation",
+      "price": 695,
+      "delivery_days": 5,
+      "revisions": 3,
+      "features": [
+        "Up to 20 files or 5000 lines refactored",
+        "Full Clean Architecture implementation",
+        "Domain-driven design patterns",
+        "Complete documentation suite",
+        "Detailed metrics & ROI analysis",
+        "Architecture decision records",
+        "Team knowledge transfer session",
+        "Future roadmap recommendations",
+        "Best practices guide integration"
+      ]
+    }
+  },
+  "assets": {
+    "hero_image": {
+      "type": "image",
+      "prompt": "Split-screen before/after code transformation. Purple and teal gradient. Left side: tangled, messy spaghetti code with red error indicators. Right side: clean, organized code blocks with SOLID principles icons and green success indicators. Professional, modern style. 16:9 ratio."
+    },
+    "thumbnail": {
+      "type": "image",
+      "prompt": "Icon showing messy code blocks transforming into organized, clean architecture. Purple and teal gradient. Simple, recognizable at small sizes. Square ratio."
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "prompt": "Clean Architecture diagram showing domain, application, and infrastructure layers with clear separation of concerns. Purple and teal gradient. Professional style. 16:9 ratio."
+      },
+      {
+        "type": "image",
+        "prompt": "Before/after metrics dashboard showing improved cyclomatic complexity, reduced coupling, and 3x development velocity increase. Charts and graphs. Purple and teal colors. 16:9 ratio."
+      },
+      {
+        "type": "image",
+        "prompt": "Developer working happily on clean, well-documented code on screen. Modern office environment. Purple and teal accent colors. Professional photography style. 16:9 ratio."
+      }
+    ]
+  },
+  "notes": "P0 Priority listing for launch.\n\nKey Differentiators:\n- Best practices repository integration (@matthewkerns/software-development-best-practices-guide)\n- Measurable ROI (3x faster development)\n- Clean Architecture (not just clean code)\n- Premium positioning ($145-695 vs competitor's $25-120)\n\nCompetitor: umair_ale3 (generic positioning, low pricing)\nOur Moat: Public repository proves expertise, hard to replicate\n\nLaunch Strategy:\n1. Include GitHub link in description\n2. Emphasize measurable ROI\n3. Target enterprise clients\n4. Premium pricing justified by methodology\n\nReference: data/research/competitor-code-refactoring-analysis.md",
+  "reference_implementations": [
+    "~/workspace/software-development-best-practices-guide",
+    "https://github.com/matthewkerns/software-development-best-practices-guide"
+  ]
+}
