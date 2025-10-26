@@ -1,0 +1,169 @@
+{
+  "id": "listing-clerk-convex-auth-p0",
+  "created_at": "2025-10-26T00:00:00.000Z",
+  "updated_at": "2025-10-26T00:00:00.000Z",
+  "status": "draft",
+  "version": 1,
+  "category": "auth-setup",
+  "tags": [
+    "clerk-convex-auth",
+    "premium",
+    "production-ready",
+    "security-first",
+    "p0"
+  ],
+  "keywords": [
+    "clerk authentication",
+    "convex backend",
+    "nextjs auth",
+    "react authentication",
+    "saas auth setup"
+  ],
+  "title": "I will implement Clerk authentication with Convex backend",
+  "description": "Stop wasting weeks implementing authentication. Get production-ready Clerk + Convex integration with bulletproof security in 2-5 days.\n\n## WHAT YOU GET\n\n🔐 **Complete Clerk Integration**\n- Next.js middleware setup (App Router or Pages)\n- Sign-in/sign-up flows with prebuilt UI\n- User profile management\n- Session management with JWT tokens\n- Multi-factor authentication (2FA)\n- Social logins (Google, GitHub, Discord, etc.)\n\n⚡ **Convex Backend Integration**\n- Server-side JWT verification (never trust client)\n- Clerk webhook handlers with signature verification\n- Real-time user data synchronization\n- Type-safe authentication helpers\n- Protected queries and mutations\n\n🛡️ **Role-Based Access Control**\n- Custom Clerk metadata for roles\n- Convex authorization rules\n- Protected routes and functions\n- Admin/user/guest permissions\n- Permission-based UI rendering\n\n✅ **Security Best Practices**\n- Server-side token validation\n- Webhook signature verification\n- HTTPS enforcement\n- CSRF protection\n- Rate limiting on auth endpoints\n- Zero-trust architecture\n\n📚 **Complete Documentation**\n- Setup and deployment guide\n- Security best practices document\n- Architecture diagrams\n- Video walkthrough (Standard/Premium)\n- Code comments explaining WHY\n\n## WHY CHOOSE ME\n\n✅ **Production Experience:** Built InfinityVault identity service with this exact stack\n✅ **Bulletproof Webhooks:** Retry logic, error handling, monitoring (not basic setup)\n✅ **Security-First:** Server-side verification, no client-trust vulnerabilities\n✅ **Type-Safe:** Full TypeScript coverage with Convex schema validation\n✅ **Complete Testing:** Automated test suites for auth flows (Standard+)\n✅ **Fast Delivery:** 2-5 days vs 2-4 weeks DIY\n\n## TECH STACK SUPPORTED\n\n- **Frontend:** Next.js 13/14 (App Router), Next.js 12 (Pages Router), React\n- **Backend:** Convex (required)\n- **Auth:** Clerk (required)\n- **Languages:** TypeScript (preferred), JavaScript\n- **Deployment:** Vercel, Netlify, any Node.js host\n\n## COMMON USE CASES\n\n🚀 **SaaS Applications:** Multi-tenant architecture, usage-based billing integration\n👥 **Collaborative Tools:** Team workspaces, shared resources, permission levels\n📱 **Mobile-First Apps:** Social auth, passwordless login, offline-first\n🎯 **Admin Dashboards:** Super admin controls, user management, audit logging\n\n## IMPORTANT: Contact Before Ordering!\n\nTo ensure I deliver exactly what you need, please share:\n- Application type (SaaS, e-commerce, internal tool, etc.)\n- Next.js version (13/14 App Router or Pages Router)\n- User roles needed (admin, user, guest, custom)\n- Social providers desired (Google, GitHub, Discord, etc.)\n- Multi-tenancy requirements (yes/no)\n\nReady for bulletproof authentication? Choose your package and let's build secure auth that actually works in production.\n\n**Reference:** InfinityVault identity service (production Clerk + Convex implementation)",
+  "search_tags": [
+    "clerk-auth",
+    "convex",
+    "nextjs",
+    "authentication",
+    "react-auth"
+  ],
+  "faqs": [
+    {
+      "question": "Why Clerk instead of NextAuth or custom auth?",
+      "answer": "Clerk provides built-in UI components (saves weeks), automatic security updates, multi-factor authentication, organization management, and no backend auth code needed. NextAuth requires custom UI and self-managed security. Custom auth has high security risk and weeks of development. For 95% of apps, Clerk is the smart choice. I'll tell you if your case is in the 5% where custom makes sense."
+    },
+    {
+      "question": "Do you support Next.js 13+ App Router?",
+      "answer": "Yes! I work with Next.js 13/14 App Router (Server Components), Next.js Pages Router, and both in the same app for gradual migration. I'll match your current setup or help you choose the right architecture for your needs."
+    },
+    {
+      "question": "What happens if webhooks fail?",
+      "answer": "I implement bulletproof webhook handling: signature verification for security, automatic retries for resilience, error logging for debugging, manual sync endpoints for recovery, and health monitoring for alerting. Webhooks are critical infrastructure—I make them work reliably in production."
+    },
+    {
+      "question": "Can I customize the Clerk UI to match my brand?",
+      "answer": "Yes! Multiple levels of customization available: Theme (colors, fonts, logos - all packages), Text (custom copy and translations), Components (custom React components - Standard+), and Flows (custom authentication flows - Premium). I'll match Clerk's UI to your brand guidelines."
+    },
+    {
+      "question": "How does billing integration work with Stripe?",
+      "answer": "Clerk integrates seamlessly with payment providers. I can sync Clerk user ID to Stripe customer, implement usage tracking, and link auth events to billing. Standard and Premium packages include basic payment provider integration (Stripe, Paddle, Lemon Squeezy)."
+    },
+    {
+      "question": "Is this GDPR compliant?",
+      "answer": "Yes! Clerk is GDPR-compliant out of the box. I'll configure data deletion workflows, user data export functionality, consent management, and privacy policy links. For HIPAA compliance, you'll need Clerk Enterprise plan + BAA (I can implement if you have the right plan). Premium package includes compliance checklist."
+    },
+    {
+      "question": "What if I already have some auth code?",
+      "answer": "No problem! I can migrate from custom auth to Clerk, upgrade from basic to production-ready implementation, fix existing Clerk + Convex integration issues, or add missing features like roles and organizations. I'll review your existing code first and provide a migration plan."
+    }
+  ],
+  "requirements": [
+    "Application type (SaaS, e-commerce, internal tool, etc.)",
+    "Next.js version (13/14 App Router, 12 Pages Router, or not using Next.js)",
+    "User types/roles needed (admin, user, guest, or custom roles)",
+    "Social login providers desired (Google, GitHub, Discord, Microsoft, Apple, etc.)",
+    "Multi-tenancy/organization features needed (yes/no, describe org structure)",
+    "Repository access (GitHub/GitLab URL or preferred code sharing method)"
+  ],
+  "packages": {
+    "basic": {
+      "name": "Basic",
+      "description": "Essential Auth Setup",
+      "price": 125,
+      "delivery_days": 2,
+      "revisions": 1,
+      "features": [
+        "Clerk application setup & configuration",
+        "Email + password authentication",
+        "One social provider (Google or GitHub)",
+        "Basic sign-in/sign-up UI components",
+        "Convex JWT verification",
+        "User synchronization via webhooks",
+        "Protected routes in Next.js middleware",
+        "User table schema in Convex",
+        "Basic setup documentation",
+        "14-day support period"
+      ]
+    },
+    "standard": {
+      "name": "Standard",
+      "description": "Complete Auth System",
+      "price": 295,
+      "delivery_days": 3,
+      "revisions": 2,
+      "features": [
+        "Everything in Basic package",
+        "Multiple social providers (Google, GitHub, Discord)",
+        "Role-based access control (admin/user/guest)",
+        "Custom role metadata in Clerk",
+        "Protected Convex functions with permissions",
+        "Permission-based UI rendering",
+        "Advanced security (rate limiting, CSRF)",
+        "Webhook signature verification",
+        "User profile management flows",
+        "Avatar/image upload integration",
+        "Comprehensive testing suite",
+        "Architecture diagrams",
+        "Security documentation",
+        "Video walkthrough (15-20 min)",
+        "30-day support period"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "description": "Enterprise Auth Platform",
+      "price": 495,
+      "delivery_days": 5,
+      "revisions": 999,
+      "features": [
+        "Everything in Standard package",
+        "Organizations & multi-tenancy setup",
+        "Team member invitation system",
+        "Org-specific roles and permissions",
+        "Data isolation per organization",
+        "Advanced RBAC (resource-level permissions)",
+        "Custom permission logic and rules",
+        "Dynamic role assignment",
+        "Custom email templates (branded)",
+        "Branded authentication pages",
+        "Audit logging implementation",
+        "Custom webhook handlers",
+        "Event-driven automation",
+        "Security audit & penetration testing",
+        "Compliance checklist (GDPR)",
+        "1-hour live training session",
+        "Team onboarding materials",
+        "60-day priority support (< 4 hr response)"
+      ]
+    }
+  },
+  "assets": {
+    "hero_image": {
+      "type": "image",
+      "prompt": "Modern security-focused design. Background: Gradient from Clerk purple to Convex blue. Center: Large shield icon with checkmark representing secure authentication. Left side: Clerk logo, right side: Convex logo. Supporting icons around shield: user profile icon, lock icon, lightning bolt (speed). Text overlay top: 'Clerk + Convex Authentication'. Text overlay bottom: 'Secure • Real-time • Type-safe'. Bottom section: Simple flow diagram 'Sign Up → Verify → Access' with arrows. Professional, clean, security-focused style. 16:9 ratio (1280x720px)."
+    },
+    "thumbnail": {
+      "type": "image",
+      "prompt": "Clerk and Convex logos side-by-side with shield icon in center. Checkmark overlay on shield. Purple and blue gradient background. Simple, recognizable at small sizes. Square ratio (500x500px)."
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "prompt": "Authentication flow diagram. Circular flow with user icon in center. Clockwise steps in rounded rectangles: 'Sign Up' (form icon), 'Clerk Auth' (shield icon), 'JWT Token' (key icon), 'Convex Verify' (checkmark icon), 'Access Granted' (unlock icon). Arrows connecting each step. Clean background with subtle gradient. Purple and blue accent colors. Title: 'Secure Authentication Flow'. Subtitle: 'Server-Side Verification'. Professional technical diagram style. 16:9 ratio (1280x720px)."
+      },
+      {
+        "type": "image",
+        "prompt": "Features showcase split layout. Left side: Tech stack logos arranged vertically (Clerk, Convex, Next.js, React, TypeScript). Right side: Feature list with icons - 'Multi-Provider Auth' (Google/GitHub icons), 'Real-Time Sync' (sync arrows icon), 'Type-Safe' (TS logo), 'RBAC' (user roles icon), 'Organizations' (team icon), 'Production Ready' (green checkmark). Clean professional layout. Purple and blue color scheme. Title: 'Complete Auth Solution'. Subtitle: 'Everything Included'. 16:9 ratio (1280x720px)."
+      },
+      {
+        "type": "image",
+        "prompt": "Before/after comparison split screen. Left side labeled 'Without' in red: Frustrated developer at computer, error messages, tangled code symbols, clock showing weeks. Right side labeled 'With' in green: Happy developer, clean code on screen, shield with checkmark, calendar showing days. Middle divider with arrow pointing right. Text at bottom: 'From Weeks to Days'. Professional illustration style. Purple and blue accents. 16:9 ratio (1280x720px)."
+      }
+    ]
+  },
+  "notes": "P0 Priority listing for launch.\n\nKey Differentiators:\n- Production reference: InfinityVault identity service\n- Bulletproof webhook implementation (not just basic setup)\n- Security-first approach (server-side verification)\n- Type-safe development (full TypeScript)\n- Specific tech stack specialization (Clerk + Convex)\n\nTarget Market: Next.js + Convex developers building SaaS\n\nPricing Strategy:\n- Basic ($125): Essential auth for MVPs\n- Standard ($295): Production-ready for most apps (MOST POPULAR)\n- Premium ($495): Enterprise features with training\n\nCompetitor Analysis:\n- Generic auth services: $50-150 (basic only)\n- Clerk consulting: $150-300/hour (expensive)\n- Our moat: Production experience + complete solution\n\nLaunch Strategy:\n1. Emphasize InfinityVault reference\n2. Highlight webhook reliability\n3. Target Next.js/Convex community\n4. Security-first messaging\n\nReference: ~/workspace/infinityvault-identity-service/",
+  "reference_implementations": [
+    "~/workspace/infinityvault-identity-service/"
+  ]
+}
