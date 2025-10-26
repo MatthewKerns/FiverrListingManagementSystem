@@ -145,6 +145,26 @@ const CATEGORY_TEMPLATES: Record<ServiceCategoryType, {
     friendlyTitle: 'I will help you protect your API',
     keyBenefits: ['DDoS protection', 'Fair usage', 'Custom limits', 'Analytics'],
     commonPainPoints: ['API abuse', 'High costs', 'Server overload']
+  },
+  'code-refactoring': {
+    urgentTitle: 'I will refactor your spaghetti code into clean architecture in 48 hours',
+    professionalTitle: 'I will transform your legacy code using enterprise-grade refactoring patterns',
+    friendlyTitle: 'I will turn your messy code into a maintainable masterpiece',
+    keyBenefits: [
+      'SOLID principles implementation',
+      'Reduced technical debt (measured)',
+      '3x faster feature development',
+      'Before/after metrics report',
+      'Clean Architecture patterns',
+      'Comprehensive documentation'
+    ],
+    commonPainPoints: [
+      'Code too complex to modify safely',
+      'New features take weeks not days',
+      'Developers avoid legacy modules',
+      'Bug fixes break other features',
+      'Technical debt crushing velocity'
+    ]
   }
   // 'redis-caching' - P1: Not immediate priority
 };

@@ -19,7 +19,8 @@ export const ServiceCategory = z.enum([
   'stripe-integration',
   'webhook-debugging',
   'database-migration',
-  'api-rate-limiting'
+  'api-rate-limiting',
+  'code-refactoring'
   // 'redis-caching' - P1: Not immediate priority
 ]);
 

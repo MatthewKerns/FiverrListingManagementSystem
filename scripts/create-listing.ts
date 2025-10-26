@@ -272,7 +272,8 @@ async function definePackages(category: ServiceCategoryType) {
     'stripe-integration': { basic: 145, standard: 295, premium: 595 },
     'webhook-debugging': { basic: 95, standard: 195, premium: 395 },
     'database-migration': { basic: 245, standard: 495, premium: 995 },
-    'api-rate-limiting': { basic: 125, standard: 245, premium: 495 }
+    'api-rate-limiting': { basic: 125, standard: 245, premium: 495 },
+    'code-refactoring': { basic: 145, standard: 345, premium: 695 }
     // 'redis-caching' - P1: Not immediate priority
   };
 

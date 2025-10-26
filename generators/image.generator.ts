@@ -124,6 +124,12 @@ const CATEGORY_IMAGE_THEMES: Record<ServiceCategoryType, {
     style: 'technical, protective',
     elements: ['shield', 'traffic meter', 'API gateway', 'throttle indicator'],
     mood: 'protective, controlled, secure'
+  },
+  'code-refactoring': {
+    primaryColor: 'purple and teal gradient',
+    style: 'before/after transformation, clean and modern',
+    elements: ['messy code blocks transforming to organized', 'SOLID principles icons', 'clean architecture diagram', 'optimization arrows'],
+    mood: 'transformative, professional, clarity'
   }
   // 'redis-caching' - P1: Not immediate priority
 };
@@ -201,7 +207,8 @@ export function generateQuickHeroPrompt(category: ServiceCategoryType): string {
     'stripe-integration': `Secure payment flow with Stripe branding. ${theme.style}. ${theme.primaryColor}. Credit card and security elements. 16:9 ratio.`,
     'webhook-debugging': `Webhook flow diagram with error detection. ${theme.style}. ${theme.primaryColor}. Debug indicators and success/error states. 16:9 ratio.`,
     'database-migration': `Safe database migration visualization. ${theme.style}. ${theme.primaryColor}. Data flowing from old to new system. 16:9 ratio.`,
-    'api-rate-limiting': `API gateway with rate limit controls. ${theme.style}. ${theme.primaryColor}. Shield and protection indicators. 16:9 ratio.`
+    'api-rate-limiting': `API gateway with rate limit controls. ${theme.style}. ${theme.primaryColor}. Shield and protection indicators. 16:9 ratio.`,
+    'code-refactoring': `Split-screen before/after code transformation. ${theme.style}. ${theme.primaryColor}. Left: tangled messy code, Right: clean organized code with SOLID principles. 16:9 ratio.`
     // 'redis-caching' - P1: Not immediate priority
   };
 

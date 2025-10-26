@@ -183,6 +183,13 @@ export const CATEGORY_TEMPLATES: Record<ServiceCategoryType, {
     friendlyTitle: 'I will help you protect your API',
     keyBenefits: ['DDoS protection', 'Fair usage', 'Custom limits', 'Analytics'],
     commonPainPoints: ['API abuse', 'High costs', 'Server overload']
+  },
+  'code-refactoring': {
+    urgentTitle: 'I will refactor your spaghetti code into clean architecture in 48 hours',
+    professionalTitle: 'I will transform your legacy code using enterprise-grade refactoring patterns',
+    friendlyTitle: 'I will turn your messy code into a maintainable masterpiece',
+    keyBenefits: ['SOLID principles', 'Clean Architecture patterns', '3x faster development', 'Before/after metrics', 'Technical debt reduction', 'Full documentation'],
+    commonPainPoints: ['Code too complex to modify', 'Features take weeks not days', 'Developers avoid legacy modules', 'Bug fixes break features', 'Technical debt crushing velocity']
   }
 };
 
