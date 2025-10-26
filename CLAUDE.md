@@ -309,6 +309,149 @@ npm run roadmap
 - **Zod Docs:** https://zod.dev/
 - **Project Roadmap:** `ROADMAP.md`
 
+## Creating New Listings: Standard Pattern (MANDATORY)
+
+### Directory Structure
+
+Each listing MUST have its own directory under `data/listings/draft/[service-name]/` with **4 required files**:
+
+```
+data/listings/draft/[service-name]/
+├── listing.json          # Complete Fiverr listing data (ready for API)
+├── README.md             # Human-readable overview
+├── STRATEGY.md           # Launch strategy & success metrics
+└── QUESTIONNAIRE.md      # Detailed service questionnaire responses
+```
+
+**Example:** `data/listings/draft/code-refactoring-vibe-cleanup/`
+
+### File Requirements
+
+#### 1. listing.json (Complete Listing Data)
+
+**Required fields:**
+- `id`, `created_at`, `updated_at`, `status`, `version`
+- `category`, `tags`, `keywords`, `title`, `description`
+- `search_tags` (max 5)
+- `faqs` (minimum 3 questions addressing specific objections)
+- `requirements` (what you need from client)
+- `packages` (basic, standard, premium with clear scope limits)
+- `assets` (hero_image, thumbnail, gallery with detailed prompts)
+- `notes` (competitive analysis, P0/P1 priority, launch strategy)
+- `reference_implementations` (links to methodology/examples)
+
+**Scope Limits (MANDATORY in packages):**
+- Define clear boundaries: file count, LOC, or specific deliverables
+- Example: "Up to 3 files or 500 lines", "Up to 10 files or 2000 LOC"
+- Prevents scope creep
+
+#### 2. README.md (Human-Readable Overview)
+
+**Required sections:**
+- Header: Status, category, created date
+- Title and full description (formatted markdown)
+- Pricing table comparing all 3 packages
+- Search tags list
+- FAQs (expanded from listing.json)
+- Image prompts (for generation reference)
+- Competitive advantage summary
+- Next steps checklist
+- Files reference
+- Links to STRATEGY.md, QUESTIONNAIRE.md, competitive analysis
+
+#### 3. STRATEGY.md (Launch Plan)
+
+**Required sections:**
+- **P0/P1 Priority Rationale:** Why this listing, why now
+- **Competitive Positioning:** Table comparing you vs competitors
+- **Pricing Justification:** Why premium/standard pricing works
+- **Target Clients:** Industries, company sizes, decision makers
+- **Launch Checklist:** Pre-launch, launch, post-launch tasks
+- **Success Metrics:** Week 1-2 targets, Month 1 goals
+- **Risk Mitigation:** Price resistance, scope creep, expectations
+- **Content Calendar:** Week-by-week promotion plan
+- **Next Actions:** Timeline with specific dates
+
+#### 4. QUESTIONNAIRE.md (Service Planning)
+
+**Required 10 sections:**
+1. **Service Definition:** Problem solved, ideal client, unique approach
+2. **Deliverables:** What client receives, tools used, file formats
+3. **Process & Timeline:** Step-by-step workflow, duration, client info needed
+4. **Pricing Strategy:** Why these prices, tier breakdown, competitor comparison
+5. **Competitive Advantage:** What competitors don't offer, why choose you, past results
+6. **Target Audience:** Industries, company sizes, technical skills required
+7. **FAQs & Objections:** Common questions, objections with responses, scope creep handling
+8. **Marketing & Positioning:** Value proposition, keywords, imagery/style
+9. **Delivery & Communication:** How delivered, frequency, revision policy
+10. **Risk Management:** What could go wrong, quality assurance, refund policy
+
+### Creation Methods
+
+**Method 1: Dedicated Generator Script (Recommended)**
+```bash
+# Create custom generator for specific service
+npx tsx scripts/generate-[service-name].ts
+```
+
+**Method 2: Interactive CLI**
+```bash
+npm run new
+# System creates all 4 files automatically after prompts
+```
+
+**Method 3: Manual (When AI quota exceeded)**
+```bash
+mkdir -p data/listings/draft/[service-name]
+# Create each file following templates above
+# Reference: data/listings/draft/code-refactoring-vibe-cleanup/
+```
+
+### Quality Checklist (Before Marking "Complete")
+
+**listing.json:**
+- [ ] All required fields present and valid
+- [ ] Pricing follows suggested ranges from `scripts/create-listing.ts`
+- [ ] 3+ FAQs addressing specific client objections
+- [ ] Clear scope limits in all packages (file count, LOC, or deliverables)
+- [ ] Image prompts detailed enough for DALL-E/Midjourney
+- [ ] Notes include competitive analysis reference
+
+**README.md:**
+- [ ] Pricing table comparing all 3 tiers
+- [ ] Competitive advantage section explains moat
+- [ ] Next steps checklist for launch
+- [ ] Links to STRATEGY.md and QUESTIONNAIRE.md
+
+**STRATEGY.md:**
+- [ ] Launch timeline specified (7-14 days typical)
+- [ ] Success metrics defined (impressions, CTR, orders, revenue)
+- [ ] Risk mitigation strategies documented
+- [ ] Content calendar or promotion plan included
+
+**QUESTIONNAIRE.md:**
+- [ ] All 10 sections completed comprehensively
+- [ ] Pricing justification includes competitor comparison table
+- [ ] Target audience clearly defined with specifics
+- [ ] Common objections addressed with prepared responses
+- [ ] Risk management includes specific refund policy
+
+### Example: Code Refactoring Listing
+
+**Reference Implementation:**
+- Location: `data/listings/draft/code-refactoring-vibe-cleanup/`
+- Competitive Analysis: `data/research/competitor-code-refactoring-analysis.md`
+- Unique Moat: Best-practices repository integration
+- Pricing Strategy: Premium ($145/$345/$695) vs competitor ($25/$55/$120)
+- Key Differentiator: Public methodology (transparency = trust)
+
+**Study this example** before creating new listings. It demonstrates:
+- Complete 4-file structure
+- Comprehensive questionnaire (15.5 KB)
+- Detailed competitive positioning
+- Clear scope limits preventing creep
+- Premium pricing justification
+
 ## Never Do
 
 - Store API keys in code (use .env)
@@ -322,6 +465,7 @@ npm run roadmap
 ## Always Do
 
 - **Read best-practices-guide** before implementing features
+- **Follow 4-file listing pattern** when creating new services (listing.json, README.md, STRATEGY.md, QUESTIONNAIRE.md)
 - Validate all LLM outputs against Zod schemas
 - Run `npm run typecheck` before commits
 - Update documentation when adding features
@@ -330,5 +474,16 @@ npm run roadmap
 - Follow naming conventions from best-practices-guide
 - Apply DRY principles (check for existing code first)
 - Use proper error handling (see best-practices ERROR_HANDLING.md)
+- **Define clear scope limits** in all package tiers (prevent scope creep)
+- **Include competitive analysis** when creating new listings (see data/research/)
+- **Reference best-practices repository** in listings where applicable (transparency = trust)
 
 Remember: This system generates professional Fiverr listings at scale. Quality copy = more conversions. Always test prompts and validate outputs.
+
+**New Listing Checklist:**
+1. Create dedicated directory: `data/listings/draft/[service-name]/`
+2. Generate all 4 required files (listing.json, README.md, STRATEGY.md, QUESTIONNAIRE.md)
+3. Complete quality checklist for each file
+4. Reference competitor analysis if available
+5. Define clear scope limits in all packages
+6. Set launch timeline and success metrics
