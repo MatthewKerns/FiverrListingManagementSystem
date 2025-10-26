@@ -4,6 +4,9 @@ dist/
 .DS_Store
 *.log
 
+# Generated output files
+output/
+
 # Data files (may contain sensitive info)
 data/listings/active/*.json
 data/listings/draft/*.json

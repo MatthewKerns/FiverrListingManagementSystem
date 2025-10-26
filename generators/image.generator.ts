@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { createLLM } from './config.js';
+import { createAutoLLM } from './config.js';
 import { ServiceCategoryType } from '../schemas/index.js';
 
 /**
@@ -135,7 +135,7 @@ export async function generateImagePrompts(
   category: ServiceCategoryType,
   title: string
 ): Promise<ImagePrompts> {
-  const llm = createLLM({ temperature: 0.8 });
+  const llm = createAutoLLM({ temperature: 0.8 });
   const structuredLLM = llm.withStructuredOutput(ImagePromptsSchema);
 
   const theme = CATEGORY_IMAGE_THEMES[category];

@@ -1,6 +1,6 @@
 import { ChatPromptTemplate } from '@langchain/core/prompts';
 import { z } from 'zod';
-import { createLLM } from './config.js';
+import { createAutoLLM } from './config.js';
 import { Listing, ServiceCategoryType } from '../schemas/index.js';
 
 /**
@@ -35,11 +35,11 @@ const CATEGORY_TEMPLATES: Record<ServiceCategoryType, {
     commonPainPoints: ['Users can\'t login', 'Security vulnerabilities', 'Broken OAuth flows']
   },
   'docker-setup': {
-    urgentTitle: 'I will containerize your app with Docker today',
-    professionalTitle: 'I will create production-ready Docker configuration',
-    friendlyTitle: 'I will help you dockerize your application the right way',
-    keyBenefits: ['Consistent environments', 'Easy deployment', 'Multi-container orchestration', 'CI/CD integration'],
-    commonPainPoints: ['Works on my machine', 'Complex setup', 'Deployment issues']
+    urgentTitle: 'I will setup Docker or EKS for your app today',
+    professionalTitle: 'I will implement Docker and AWS EKS container solutions',
+    friendlyTitle: 'I will help you containerize with Docker or Kubernetes',
+    keyBenefits: ['Docker containerization', 'AWS EKS/Kubernetes orchestration', 'Production-ready configs', 'Multi-container deployments', 'CI/CD integration'],
+    commonPainPoints: ['Works on my machine', 'Complex Kubernetes setup', 'EKS configuration', 'Deployment issues']
   },
   'database-setup': {
     urgentTitle: 'I will setup your database in 24 hours',
@@ -77,11 +77,11 @@ const CATEGORY_TEMPLATES: Record<ServiceCategoryType, {
     commonPainPoints: ['Deployment failures', 'Downtime', 'Performance issues']
   },
   'ai-integration': {
-    urgentTitle: 'I will integrate AI into your app in 48 hours',
-    professionalTitle: 'I will implement production-ready AI features',
-    friendlyTitle: 'I will help you add AI to your application',
-    keyBenefits: ['LangChain integration', 'Cost optimization', 'Streaming responses', 'Error handling'],
-    commonPainPoints: ['High costs', 'Slow responses', 'Integration complexity']
+    urgentTitle: 'I will build AI workflows with LangChain in 48 hours',
+    professionalTitle: 'I will implement AI automation with LangChain and LangGraph',
+    friendlyTitle: 'I will help you build AI workflows and automations',
+    keyBenefits: ['LangChain/LangGraph integration', 'Automation workflows', 'Multi-agent systems', 'Cost optimization', 'Streaming responses'],
+    commonPainPoints: ['Complex AI integrations', 'High costs', 'Workflow orchestration', 'Agent coordination']
   },
   'consulting-audit': {
     urgentTitle: 'I will audit your codebase in 48 hours',
@@ -155,7 +155,7 @@ const CATEGORY_TEMPLATES: Record<ServiceCategoryType, {
 export async function generateCopyVariations(
   listing: Partial<Listing>
 ): Promise<CopyVariation[]> {
-  const llm = createLLM({ temperature: 0.8 });
+  const llm = createAutoLLM({ temperature: 0.8 });
 
   const template = CATEGORY_TEMPLATES[listing.category!];
   if (!template) {
@@ -232,7 +232,7 @@ export async function generateDescription(
   category: ServiceCategoryType,
   tone: 'urgent' | 'professional' | 'friendly' = 'professional'
 ): Promise<string> {
-  const llm = createLLM({ temperature: 0.7 });
+  const llm = createAutoLLM({ temperature: 0.7 });
 
   const template = CATEGORY_TEMPLATES[category];
 

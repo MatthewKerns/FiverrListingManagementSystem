@@ -19,6 +19,9 @@ export const LangChainConfigSchema = z.object({
   default_max_tokens: z.number().positive().default(2000),
   default_model: z.string().default('gpt-4o-mini'),
 
+  // LLM Provider selection
+  llm_provider: z.enum(['openai', 'anthropic', 'auto']).default('auto'),
+
   // OpenAI settings
   openai_api_key: z.string(),
 
