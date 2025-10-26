@@ -1,7 +1,7 @@
 # Fiverr Listings Index
 
 **Last Updated:** 2025-10-26
-**Total Active Slots:** 7 Fiverr gigs (3 P0, 2 P1, 0 P2)
+**Total Active Slots:** 7 Fiverr gigs (4 P0, 2 P1, 0 P2)
 **Fiverr Plan:** Standard (7 gigs max)
 
 ## Directory Structure
@@ -52,12 +52,13 @@ data/listings/
 
 **Slot Limit:** 4 active listings (Fiverr Standard plan constraint)
 
-**Current P0 Inventory:** 3 listings
+**Current P0 Inventory:** 4 listings
 1. **code-refactoring-vibe-cleanup** (development) - $145-695
 2. **clerk-convex-auth** (development) - $125-495
 3. **aws-service-setup** (development) - $245-995
+4. **production-readiness-audit** (consulting) - $395-1,495
 
-**Available P0 Slots:** 1
+**Available P0 Slots:** 0 (MAXED OUT)
 
 ### P1 Priority (Launch After P0 Validated)
 
@@ -176,7 +177,7 @@ Some listings blur the lines:
 
 ## Current Listings Inventory
 
-### P0 Priority (3/4 slots used)
+### P0 Priority (4/4 slots used - MAXED OUT)
 
 #### Development (3 listings)
 
@@ -210,9 +211,18 @@ Some listings blur the lines:
    - **Target Market:** Heroku refugees, startups needing production AWS
    - **Expected Revenue:** $1,000-2,500/month
 
-#### Consulting (0 listings)
+#### Consulting (1 listing)
 
-- **Available for:** Code audit services, architecture reviews, technical advisory
+1. **production-readiness-audit** (draft)
+   - **Status:** Draft (ready to launch)
+   - **Category:** consulting-audit
+   - **Pricing:** $395 / $795 / $1,495
+   - **Moat:** 8-area comprehensive framework + 50+ audits conducted
+   - **Key Differentiator:** Video walkthroughs + money-back guarantee + cross-sell pipeline
+   - **Reference:** 50+ production audits, InfinityVault, disaster prevention experience
+   - **Target Market:** Pre-launch founders, post-incident teams, pre-funding CTOs, agencies
+   - **Expected Revenue:** $1,500-3,000/month base + $1,000-2,000 recurring
+   - **Cross-Sell:** 40% conversion to implementation services (audit → dev listings)
 
 ### P1 Priority (2/10 slots used)
 
