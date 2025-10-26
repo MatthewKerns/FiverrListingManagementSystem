@@ -1,0 +1,17 @@
+name: Pricing Strategy
+version: 1.0.0
+description: Determine optimal value-based pricing with premium justification and ROI calculations
+author: MatthewKerns
+created: 2025-10-25
+category: pricing
+tags:
+  - pricing
+  - value-based-pricing
+  - roi-calculation
+  - premium-positioning
+dependencies:
+  - competitive-analysis
+usage:
+  - "Help me price a [service-category] listing"
+  - "Calculate ROI for [service] pricing"
+  - "Justify premium pricing for [service]"

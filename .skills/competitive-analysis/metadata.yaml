@@ -1,0 +1,17 @@
+name: Competitive Analysis
+version: 1.0.0
+description: Analyze competitor Fiverr listings to identify pricing gaps and positioning opportunities
+author: MatthewKerns
+created: 2025-10-25
+category: research
+tags:
+  - competitive-analysis
+  - pricing
+  - positioning
+  - differentiation
+dependencies:
+  - listing-generator
+usage:
+  - "Analyze competitors for [service-category]"
+  - "Find pricing gaps in [category] listings"
+  - "Help me differentiate from [competitor-username]"

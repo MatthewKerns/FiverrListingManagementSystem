@@ -1,0 +1,19 @@
+name: Questionnaire Guide
+version: 1.0.0
+description: Guide completion of the comprehensive 10-section service questionnaire for thorough listing planning
+author: MatthewKerns
+created: 2025-10-25
+category: planning
+tags:
+  - questionnaire
+  - service-planning
+  - strategic-positioning
+  - risk-assessment
+dependencies:
+  - listing-generator
+  - competitive-analysis
+  - pricing-strategy
+usage:
+  - "Help me complete questionnaire for [service-name]"
+  - "Guide me through the 10 sections for [listing]"
+  - "Review my questionnaire for completeness"

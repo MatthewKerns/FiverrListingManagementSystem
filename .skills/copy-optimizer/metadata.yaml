@@ -1,0 +1,18 @@
+name: Copy Optimizer
+version: 1.0.0
+description: Improve listing copy with proven frameworks, pain point targeting, and conversion optimization
+author: MatthewKerns
+created: 2025-10-25
+category: copywriting
+tags:
+  - copywriting
+  - conversion-optimization
+  - pain-points
+  - messaging
+dependencies:
+  - listing-generator
+  - competitive-analysis
+usage:
+  - "Optimize copy for [listing-name]"
+  - "Improve title for [service]"
+  - "Write compelling description for [category]"

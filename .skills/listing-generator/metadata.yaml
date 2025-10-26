@@ -1,0 +1,18 @@
+name: Fiverr Listing Generator
+version: 1.0.0
+description: Generate complete Fiverr listings with 4-file pattern (listing.json, README.md, STRATEGY.md, QUESTIONNAIRE.md)
+author: MatthewKerns
+created: 2025-10-25
+category: listing-creation
+tags:
+  - fiverr
+  - listing-generation
+  - documentation
+  - strategy
+dependencies:
+  - best-practices-guide
+  - competitive-analysis
+usage:
+  - "Generate a new [service-name] Fiverr listing"
+  - "Create complete listing for [category]"
+  - "Help me create a Fiverr listing following the 4-file pattern"
