@@ -7,10 +7,20 @@ dist/
 # Generated output files
 output/
 
+# Development tools output
+dev-tools/test-results/*.txt
+dev-tools/test-results/*.json
+dev-tools/test-results/*.html
+!dev-tools/test-results/.gitkeep
+
 # Data files (may contain sensitive info)
 data/listings/active/*.json
 data/listings/draft/*.json
+data/listings/paused/*.json
+data/listings/archived/*.json
 data/analytics/*.json
+data/research/*.json
 
-# Keep templates
+# Keep .gitkeep files and templates
+!**/.gitkeep
 !data/listings/templates/*.json

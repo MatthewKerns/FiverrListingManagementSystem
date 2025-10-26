@@ -20,8 +20,16 @@ npm install
 # Copy environment file
 cp .env.example .env
 
-# Add your OpenAI API key to .env
-# OPENAI_API_KEY=sk-...
+# Configure AI provider (OpenAI or Anthropic)
+# See docs/AI-SETUP.md for detailed setup
+# OPENAI_API_KEY=sk-proj-...
+# or
+# ANTHROPIC_API_KEY=sk-ant-...
+
+# Test your AI connection
+npm run test:openai
+# or
+npm run test:anthropic
 
 # Create your first listing
 npm run new
@@ -136,18 +144,43 @@ Displays your `ROADMAP.md` with current sprint, pipeline, and performance tracki
 
 ## LangChain Integration
 
-This system uses LangChain for:
+This system uses LangChain with support for multiple AI providers:
 
 - **Structured Output** - Generate copy variations with consistent schema
 - **Prompt Templates** - Category-specific prompts for better results
-- **Multi-Model Support** - OpenAI (GPT-4o-mini) with easy model switching
+- **Multi-Provider Support** - OpenAI (GPT-4o-mini) or Anthropic (Claude 3.5 Sonnet)
+- **Auto-Switching** - Automatically selects best available provider
 - **LangSmith Integration** - Optional debugging and monitoring
 
-Configuration in `.env`:
+### Supported AI Providers
+
+**OpenAI (GPT-4o-mini)**
+- Lower cost (~$0.01-0.03/listing)
+- Faster generation
+- Good for development/testing
+
+**Anthropic (Claude 3.5 Sonnet)**
+- Higher quality output
+- Better reasoning
+- Recommended for production listings
+
+### Quick Configuration
 
 ```env
-OPENAI_API_KEY=sk-...
-DEFAULT_MODEL=gpt-4o-mini
+# Option 1: OpenAI
+OPENAI_API_KEY=sk-proj-your-key-here
+LLM_PROVIDER=openai
+
+# Option 2: Anthropic (recommended)
+ANTHROPIC_API_KEY=sk-ant-your-key-here
+LLM_PROVIDER=anthropic
+
+# Option 3: Auto (uses Anthropic if available, else OpenAI)
+OPENAI_API_KEY=sk-proj-...
+ANTHROPIC_API_KEY=sk-ant-...
+LLM_PROVIDER=auto
+
+# Model settings (optional)
 DEFAULT_TEMPERATURE=0.7
 DEFAULT_MAX_TOKENS=2000
 
@@ -155,6 +188,18 @@ DEFAULT_MAX_TOKENS=2000
 LANGSMITH_API_KEY=
 LANGSMITH_PROJECT=fiverr-listing-system
 ```
+
+### Testing AI Connection
+
+```bash
+# Test OpenAI
+npm run test:openai
+
+# Test Anthropic
+npm run test:anthropic
+```
+
+**📖 For detailed setup instructions, see [docs/AI-SETUP.md](./docs/AI-SETUP.md)**
 
 ## Internal Quick Start Guides
 

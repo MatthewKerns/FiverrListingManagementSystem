@@ -11,8 +11,8 @@
     "analyze": "tsx scripts/analyze-performance.ts",
     "sync": "tsx scripts/sync-to-fiverr.ts",
     "roadmap": "tsx scripts/show-roadmap.ts",
-    "test:openai": "tsx scripts/test-openai.ts",
-    "test:anthropic": "tsx scripts/test-anthropic.ts",
+    "test:openai": "tsx dev-tools/scripts/test-openai.ts",
+    "test:anthropic": "tsx dev-tools/scripts/test-anthropic.ts",
     "dev": "tsx watch scripts/create-listing.ts",
     "typecheck": "tsc --noEmit"
   },
