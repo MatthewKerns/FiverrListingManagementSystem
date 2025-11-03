@@ -156,7 +156,7 @@ The system follows best practices from industry-standard BRD methodologies and i
 
 ### 5. P0-Specific Proposal Guides
 
-**Location:** `data/listings/p0-priority/{consulting|development}/draft/{service-name}/PROPOSAL_GUIDE.md`
+**Location:** `listings/p0-priority/{consulting|development}/draft/{service-name}/PROPOSAL_GUIDE.md`
 
 **Services Covered:**
 
@@ -222,7 +222,7 @@ The system follows best practices from industry-standard BRD methodologies and i
 
 ### Step 3: Check for Service-Specific Guide
 
-**Action:** Look in `data/listings/p0-priority/{consulting|development}/draft/`
+**Action:** Look in `listings/p0-priority/{consulting|development}/draft/`
 
 **If Exists:**
 - Use the `PROPOSAL_GUIDE.md` for that service
@@ -505,8 +505,8 @@ Best,
 - `node_modules/@matthewkerns/software-development-best-practices-guide/`
 
 **P0 Listings:**
-- `data/listings/p0-priority/consulting/draft/` - Consulting services
-- `data/listings/p0-priority/development/draft/` - Development services
+- `listings/p0-priority/consulting/draft/` - Consulting services
+- `listings/p0-priority/development/draft/` - Development services
 
 ---
 

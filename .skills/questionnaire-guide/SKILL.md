@@ -239,7 +239,7 @@ Don't ignore elephant in room:
 
 ## Reference Implementation
 
-**Example:** `data/listings/draft/code-refactoring-vibe-cleanup/QUESTIONNAIRE.md`
+**Example:** `listings/draft/code-refactoring-vibe-cleanup/QUESTIONNAIRE.md`
 
 **Size:** 15.5 KB (comprehensive!)
 

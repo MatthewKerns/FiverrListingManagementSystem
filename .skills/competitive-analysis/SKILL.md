@@ -173,7 +173,7 @@ Our listing will succeed if:
 ## Reference Examples
 
 ### Example 1: Code Refactoring
-**Location:** `data/research/competitor-code-refactoring-analysis.md`
+**Location:** `research/competitor-code-refactoring-analysis.md`
 
 **Competitor:** umair_ale3 ($25-120)
 **Us:** Vibe Code Cleanup ($145-695)
@@ -191,10 +191,10 @@ Our listing will succeed if:
 When creating a new listing:
 
 1. **Run competitive analysis FIRST**
-2. **Document in:** `data/research/competitor-[service]-analysis.md`
+2. **Document in:** `research/competitor-[service]-analysis.md`
 3. **Reference in listing.json notes:**
    ```json
-   "notes": "Competitor: [username]. Our moat: [unique differentiator]. See data/research/..."
+   "notes": "Competitor: [username]. Our moat: [unique differentiator]. See research/..."
    ```
 4. **Use insights in STRATEGY.md**
 5. **Address gaps in QUESTIONNAIRE.md**

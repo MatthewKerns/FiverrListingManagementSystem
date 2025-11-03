@@ -18,7 +18,7 @@ This skill helps create comprehensive Fiverr listings with:
 
 ## File Pattern (MANDATORY)
 
-Every listing must be created in: `data/listings/draft/[service-name]/`
+Every listing must be created in: `listings/draft/[service-name]/`
 
 ### Required Files
 
@@ -146,7 +146,7 @@ Address specific objections:
 
 ## Reference Implementation
 
-**Example:** `data/listings/draft/code-refactoring-vibe-cleanup/`
+**Example:** `listings/draft/code-refactoring-vibe-cleanup/`
 
 Study this for:
 - Complete 4-file structure
@@ -222,7 +222,7 @@ When generating a listing, create all 4 files in sequence:
 
 This skill works with:
 - Best-practices-guide package (@matthewkerns/software-development-best-practices-guide)
-- Competitive analysis docs (data/research/)
+- Competitive analysis docs (research/)
 - Existing listing templates (generators/copy.generator.ts)
 - Pricing suggestions (scripts/create-listing.ts)
 

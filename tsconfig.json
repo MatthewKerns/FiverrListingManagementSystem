@@ -21,9 +21,9 @@
     "allowSyntheticDefaultImports": true
   },
   "include": [
-    "schemas/**/*",
-    "generators/**/*",
-    "scripts/**/*",
+    "tools/schemas/**/*",
+    "tools/generators/**/*",
+    "tools/scripts/**/*",
     "api/**/*",
     "web/**/*"
   ],

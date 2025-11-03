@@ -758,7 +758,7 @@ A professional proposal is more than a price quote—it's:
 
 - **Templates:** `templates/proposals/` and `templates/requirements-gathering/`
 - **BRD Guide:** `templates/brd/BRD_TEMPLATE.md`
-- **P0 Service-Specific Guides:** `data/listings/p0-priority/{consulting|development}/draft/{service}/PROPOSAL_GUIDE.md`
+- **P0 Service-Specific Guides:** `listings/p0-priority/{consulting|development}/draft/{service}/PROPOSAL_GUIDE.md`
 - **Example:** `~/Downloads/IDEA_Brand_Coach_Proposal_v2.4_FINAL.html`
 
 **Questions or improvements?** This is a living document. Update as you learn from each proposal.

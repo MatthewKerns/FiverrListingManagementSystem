@@ -328,7 +328,7 @@ When creating a listing:
 
 ## Reference Implementation
 
-**Example:** `data/listings/draft/code-refactoring-vibe-cleanup/`
+**Example:** `listings/draft/code-refactoring-vibe-cleanup/`
 
 **Pricing:** $145/$345/$695 (5-6x competitor)
 **Scope Limits:** 3/10/20 files or 500/2000/5000 LOC

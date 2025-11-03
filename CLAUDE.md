@@ -73,10 +73,10 @@ const result = await structuredLLM.invoke(prompt);
 
 ### File-Based Data Pattern
 
-- All listings stored as JSON in `data/listings/`
+- All listings stored as JSON in `listings/`
 - Status-based organization: `draft/`, `active/`, `archived/`
-- Analytics in `data/analytics/`
-- Research/templates in `data/research/` and `data/listings/templates/`
+- Analytics in `analytics/`
+- Research/templates in `research/` and `listings/templates/`
 
 ### Generator Pattern
 
@@ -98,7 +98,7 @@ export async function generateCopyVariations(
 ### Type Safety (MANDATORY)
 
 - **TypeScript strict mode** enabled
-- **Zod schemas** for all data structures (`schemas/`)
+- **Zod schemas** for all data structures (`tools/schemas/`)
 - **Type inference** from Zod schemas: `z.infer<typeof Schema>`
 - **No `any` types** - use proper typing or `unknown` with guards
 
@@ -131,30 +131,46 @@ try {
 
 ```
 FiverrListingManagementSystem/
-├── data/                    # Data persistence
-│   ├── listings/
-│   │   ├── draft/          # Work in progress
-│   │   ├── active/         # Live on Fiverr
-│   │   ├── archived/       # Retired
-│   │   └── templates/      # Reusable templates
-│   ├── analytics/          # Performance data
-│   └── research/           # Competitor analysis
-├── schemas/                # Zod schemas
-│   ├── listing.schema.ts
-│   └── config.schema.ts
-├── generators/             # LangChain generators
-│   ├── copy.generator.ts
-│   ├── listing.generator.ts
-│   └── index.ts
-├── scripts/               # CLI scripts
-│   ├── create-listing.ts
-│   ├── list-listings.ts
-│   ├── generate-copy.ts
-│   ├── generate-listings.ts
-│   ├── analyze-performance.ts
-│   └── show-roadmap.ts
-├── output/               # Generated listings (gitignored)
-└── ROADMAP.md           # Project roadmap
+├── listings/               # Listing data (moved from listings/)
+│   ├── draft/             # Work in progress
+│   ├── active/            # Live on Fiverr
+│   ├── archived/          # Retired
+│   ├── p0-priority/       # P0 priority listings
+│   ├── p1-priority/       # P1 priority listings
+│   └── templates/         # Reusable templates
+├── analytics/             # Performance data (moved from analytics/)
+├── research/              # Competitor analysis (moved from research/)
+├── playbooks/             # Stage-by-stage client engagement guides
+│   ├── 01-lead-generation/
+│   ├── 02-lead-capture/
+│   ├── 03-onboarding-call/
+│   ├── 04-proposal-creation/
+│   ├── 05-proposal-negotiation/
+│   ├── 06-agreement-sow/
+│   ├── 07-work-execution/
+│   ├── 08-change-management/
+│   ├── 09-phased-delivery/
+│   └── 10-offboarding/
+├── examples/              # Complete client engagement examples
+│   └── vibe-code-cleanup/ # Running example through all 10 stages
+├── tools/                 # Development tools (moved from root)
+│   ├── generators/        # LangChain generators
+│   │   ├── copy.generator.ts
+│   │   ├── listing.generator.ts
+│   │   └── index.ts
+│   ├── scripts/          # CLI scripts
+│   │   ├── create-listing.ts
+│   │   ├── list-listings.ts
+│   │   ├── generate-copy.ts
+│   │   ├── generate-listings.ts
+│   │   ├── analyze-performance.ts
+│   │   └── show-roadmap.ts
+│   └── schemas/          # Zod schemas
+│       ├── listing.schema.ts
+│       └── config.schema.ts
+├── templates/            # Proposal and communication templates
+├── output/              # Generated listings (gitignored)
+└── ROADMAP.md          # Project roadmap
 ```
 
 ## LangChain Configuration
@@ -184,7 +200,7 @@ LANGSMITH_TRACING=true
 
 ### Prompt Templates
 
-- Category-specific prompts in `generators/copy.generator.ts`
+- Category-specific prompts in `tools/generators/copy.generator.ts`
 - Use template variables: `{category}`, `{tone}`, `{constraints}`
 - Include context: pain points, benefits, target audience
 
@@ -192,12 +208,12 @@ LANGSMITH_TRACING=true
 
 ### Service Categories
 
-Supported categories in `generators/copy.generator.ts`:
+Supported categories in `tools/generators/copy.generator.ts`:
 - `auth-fix`, `docker-setup`, `database-setup`
 - `clerk-convex-setup`, `convex-setup`
 - `email-setup`, `deployment`, `ai-integration`
 - `consulting-audit`, `consulting-ai`
-- And more... (see generators/copy.generator.ts:28-147)
+- And more... (see tools/generators/copy.generator.ts:28-147)
 
 ### Copy Generation
 
@@ -218,7 +234,7 @@ const variations = await generateCopyVariations(category, config);
 3. **User selection** (review and choose preferred)
 4. **Image prompts** (hero, thumbnails, gallery)
 5. **Pricing setup** (basic, standard, premium)
-6. **Save to file** (`data/listings/draft/`)
+6. **Save to file** (`listings/draft/`)
 
 ## Testing Strategy
 
@@ -278,7 +294,7 @@ npm run roadmap
 
 ### Adding New Service Category
 
-1. Add category definition in `generators/copy.generator.ts`
+1. Add category definition in `tools/generators/copy.generator.ts`
 2. Define category-specific context (pain points, benefits)
 3. Test generation with `npm run generate`
 4. Create reference implementation in `~/workspace/fiverr/gigs/[category]/`
@@ -288,7 +304,7 @@ npm run roadmap
 
 1. Analyze performance data (`npm run analyze`)
 2. Identify low-performing listings
-3. Adjust prompts in `generators/copy.generator.ts`
+3. Adjust prompts in `tools/generators/copy.generator.ts`
 4. A/B test new variations
 5. Document findings in `ROADMAP.md`
 
@@ -313,17 +329,17 @@ npm run roadmap
 
 ### Directory Structure
 
-Each listing MUST have its own directory under `data/listings/draft/[service-name]/` with **4 required files**:
+Each listing MUST have its own directory under `listings/p0-priority/[category]/[service-name]/` or `listings/draft/[service-name]/` with **4 required files**:
 
 ```
-data/listings/draft/[service-name]/
+listings/p0-priority/[category]/[service-name]/
 ├── listing.json          # Complete Fiverr listing data (ready for API)
 ├── README.md             # Human-readable overview
 ├── STRATEGY.md           # Launch strategy & success metrics
 └── QUESTIONNAIRE.md      # Detailed service questionnaire responses
 ```
 
-**Example:** `data/listings/draft/code-refactoring-vibe-cleanup/`
+**Example:** `listings/p0-priority/development/code-refactoring-vibe-cleanup/`
 
 ### File Requirements
 
@@ -391,7 +407,7 @@ data/listings/draft/[service-name]/
 **Method 1: Dedicated Generator Script (Recommended)**
 ```bash
 # Create custom generator for specific service
-npx tsx scripts/generate-[service-name].ts
+npx tsx tools/scripts/generate-[service-name].ts
 ```
 
 **Method 2: Interactive CLI**
@@ -402,16 +418,16 @@ npm run new
 
 **Method 3: Manual (When AI quota exceeded)**
 ```bash
-mkdir -p data/listings/draft/[service-name]
+mkdir -p listings/draft/[service-name]
 # Create each file following templates above
-# Reference: data/listings/draft/code-refactoring-vibe-cleanup/
+# Reference: listings/p0-priority/development/code-refactoring-vibe-cleanup/
 ```
 
 ### Quality Checklist (Before Marking "Complete")
 
 **listing.json:**
 - [ ] All required fields present and valid
-- [ ] Pricing follows suggested ranges from `scripts/create-listing.ts`
+- [ ] Pricing follows suggested ranges from `tools/scripts/create-listing.ts`
 - [ ] 3+ FAQs addressing specific client objections
 - [ ] Clear scope limits in all packages (file count, LOC, or deliverables)
 - [ ] Image prompts detailed enough for DALL-E/Midjourney
@@ -439,8 +455,8 @@ mkdir -p data/listings/draft/[service-name]
 ### Example: Code Refactoring Listing
 
 **Reference Implementation:**
-- Location: `data/listings/draft/code-refactoring-vibe-cleanup/`
-- Competitive Analysis: `data/research/competitor-code-refactoring-analysis.md`
+- Location: `listings/p0-priority/development/code-refactoring-vibe-cleanup/`
+- Competitive Analysis: `research/competitor-code-refactoring-analysis.md`
 - Unique Moat: Best-practices repository integration
 - Pricing Strategy: Premium ($145/$345/$695) vs competitor ($25/$55/$120)
 - Key Differentiator: Public methodology (transparency = trust)
@@ -470,18 +486,18 @@ mkdir -p data/listings/draft/[service-name]
 - Run `npm run typecheck` before commits
 - Update documentation when adding features
 - Test prompts with multiple categories
-- Track performance metrics in `data/analytics/`
+- Track performance metrics in `analytics/`
 - Follow naming conventions from best-practices-guide
 - Apply DRY principles (check for existing code first)
 - Use proper error handling (see best-practices ERROR_HANDLING.md)
 - **Define clear scope limits** in all package tiers (prevent scope creep)
-- **Include competitive analysis** when creating new listings (see data/research/)
+- **Include competitive analysis** when creating new listings (see research/)
 - **Reference best-practices repository** in listings where applicable (transparency = trust)
 
 Remember: This system generates professional Fiverr listings at scale. Quality copy = more conversions. Always test prompts and validate outputs.
 
 **New Listing Checklist:**
-1. Create dedicated directory: `data/listings/draft/[service-name]/`
+1. Create dedicated directory: `listings/p0-priority/[category]/[service-name]/` or `listings/draft/[service-name]/`
 2. Generate all 4 required files (listing.json, README.md, STRATEGY.md, QUESTIONNAIRE.md)
 3. Complete quality checklist for each file
 4. Reference competitor analysis if available

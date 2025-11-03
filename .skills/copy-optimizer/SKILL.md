@@ -200,7 +200,7 @@ Share:
 
 ## Best Practices from Code-Refactoring Example
 
-Reference: `data/listings/draft/code-refactoring-vibe-cleanup/`
+Reference: `listings/draft/code-refactoring-vibe-cleanup/`
 
 **What Works:**
 - ✅ Specific methodology (Clean Architecture)

@@ -30,7 +30,7 @@ Claude Skills are structured knowledge modules that:
 
 **Dependencies:** None (foundational skill)
 
-**Reference Implementation:** `data/listings/draft/code-refactoring-vibe-cleanup/`
+**Reference Implementation:** `listings/draft/code-refactoring-vibe-cleanup/`
 
 ---
 
@@ -137,7 +137,7 @@ Claude Skills are structured knowledge modules that:
 
 **Dependencies:** listing-generator, competitive-analysis, pricing-strategy
 
-**Reference:** `data/listings/draft/code-refactoring-vibe-cleanup/QUESTIONNAIRE.md` (15.5 KB)
+**Reference:** `listings/draft/code-refactoring-vibe-cleanup/QUESTIONNAIRE.md` (15.5 KB)
 
 ---
 
@@ -160,7 +160,7 @@ graph TD
 1. **Competitive Analysis** (30-60 min)
    - Research 3-5 competitors
    - Identify gaps and moats
-   - Document in `data/research/competitor-[category]-analysis.md`
+   - Document in `research/competitor-[category]-analysis.md`
 
 2. **Questionnaire Guide** (2-4 hours)
    - Complete all 10 sections thoroughly
@@ -265,7 +265,7 @@ usage:
 Skills guide the creation of listings in this structure:
 
 ```
-data/listings/draft/[service-name]/
+listings/draft/[service-name]/
 ├── listing.json         # Generated with: listing-generator
 ├── README.md           # Optimized with: copy-optimizer
 ├── STRATEGY.md         # Informed by: competitive-analysis, pricing-strategy
@@ -295,7 +295,7 @@ data/listings/draft/[service-name]/
 **Do:** Follow the workflow (competitive-analysis → questionnaire → pricing → copy → generator)
 
 ### 2. Reference Implementations
-**Gold Standard:** `data/listings/draft/code-refactoring-vibe-cleanup/`
+**Gold Standard:** `listings/draft/code-refactoring-vibe-cleanup/`
 - 15.5 KB questionnaire
 - Premium pricing (5-6x competitor)
 - Public methodology moat
@@ -349,8 +349,8 @@ When creating or updating skills:
 ### Internal
 - `CLAUDE.md` - Project documentation for AI assistants
 - `ROADMAP.md` - P0/P1 listing priorities
-- `data/research/` - Competitive analysis documents
-- `data/listings/draft/` - Draft listings
+- `research/` - Competitive analysis documents
+- `listings/draft/` - Draft listings
 
 ### External
 - [@matthewkerns/software-development-best-practices-guide](https://github.com/matthewkerns/software-development-best-practices-guide)
